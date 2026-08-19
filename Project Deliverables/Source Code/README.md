@@ -4,6 +4,7 @@
 
 > **AI & Machine Learning Mania — Contest Entry**
 > **Team Name**: Neural Creators
+> **Team Leader**: Ahmed Bilal Khan
 > **Repository Link**: [https://github.com/bkhanzaza551-a11y/Neural_creators](https://github.com/bkhanzaza551-a11y/Neural_creators)
 > 100% test-pass rate · 98–100% intent-classification accuracy · Zero-dependency fallback engine · Responsive chat-first storefront
 
