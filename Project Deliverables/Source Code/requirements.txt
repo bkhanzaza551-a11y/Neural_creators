@@ -1,0 +1,5 @@
+# Core runtime (works with the NumPy fallback engine — no TensorFlow needed)
+numpy>=1.24
+nltk>=3.8
+flask>=3.0
+flask-cors>=4.0

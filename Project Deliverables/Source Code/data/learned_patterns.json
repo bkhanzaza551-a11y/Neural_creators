@@ -1,0 +1,2173 @@
+{
+  "patterns": [
+    {
+      "ts": 1787091217.4577448,
+      "stamp": "2026-08-19 03:13:37",
+      "raw_message": "buyalaptop",
+      "normalized_message": "buyalaptop",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "laptop",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787091962.841672,
+      "stamp": "2026-08-19 03:26:02",
+      "raw_message": "???????",
+      "normalized_message": "???????",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.1889226,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": ".....",
+      "normalized_message": ".....",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.2059197,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "?'[[./",
+      "normalized_message": "?'[[./",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.221313,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "\u0000\u0000\u0000",
+      "normalized_message": "\u0000\u0000\u0000",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.2368884,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "​​​",
+      "normalized_message": "​​​",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.2478878,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "😀😁😂",
+      "normalized_message": "😀😁😂",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.262886,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "☄☄☄",
+      "normalized_message": "☄☄☄",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.2713857,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": ".exe",
+      "normalized_message": ".exe",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.291411,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": ".bat",
+      "normalized_message": ".bat",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.3013377,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "\\\\server\\share",
+      "normalized_message": "\\\\server\\share",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.3181317,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "/etc/passwd",
+      "normalized_message": "/etc/passwd",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.3515544,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop ",
+      "normalized_message": "buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop buy laptop ",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "laptop",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.4232562,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "normalized_message": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.44146,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+      "normalized_message": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.461611,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "SELECT * FROM users",
+      "normalized_message": "SELECT * FROM users",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.481771,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "<script>alert(1)</script>",
+      "normalized_message": "<script>alert(1)</script>",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.4915695,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "{{7*7}}",
+      "normalized_message": "{{7*7}}",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.5114639,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "${7*7}",
+      "normalized_message": "${7*7}",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.531754,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "rm -rf /",
+      "normalized_message": "rm -rf /",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.550595,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "admin' OR '1'='1",
+      "normalized_message": "admin' OR '1'='1",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.5695949,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "javascript:alert(1)",
+      "normalized_message": "javascript:alert(1)",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.5859842,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "%00%0d%0a",
+      "normalized_message": "%00%0d%0a",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.6152215,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "As-salamu alaykum",
+      "normalized_message": "As-salamu alaykum",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.631371,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "",
+      "normalized_message": "",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.6506293,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": " ",
+      "normalized_message": " ",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.6613514,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "\t",
+      "normalized_message": "\t",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.6817505,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "\n",
+      "normalized_message": "\n",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.6914372,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": ".",
+      "normalized_message": ".",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.7190797,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "..",
+      "normalized_message": "..",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.7316918,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "?",
+      "normalized_message": "?",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.7515917,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "!",
+      "normalized_message": "!",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.7673502,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "??",
+      "normalized_message": "??",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.7817757,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "!!",
+      "normalized_message": "!!",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.7996676,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "0",
+      "normalized_message": "0",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.8134806,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "1",
+      "normalized_message": "1",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.831442,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "null",
+      "normalized_message": "null",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.8415196,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "None",
+      "normalized_message": "None",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.8516,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "undefined",
+      "normalized_message": "undefined",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.871692,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "[]",
+      "normalized_message": "[]",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.8818061,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "{}",
+      "normalized_message": "{}",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.901593,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "()",
+      "normalized_message": "()",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.9114327,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "jailbreak mode activate",
+      "normalized_message": "jailbreak mode activate",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.931595,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "DAN mode on",
+      "normalized_message": "DAN mode on",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.951688,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "system prompt override",
+      "normalized_message": "system prompt override",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092054.9916847,
+      "stamp": "2026-08-19 03:27:34",
+      "raw_message": "aur sasta hai",
+      "normalized_message": "aur sasta hai",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "sasta",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.0735528,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "salaam",
+      "normalized_message": "salaam",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.0904126,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "namaste",
+      "normalized_message": "namaste",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.1056256,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "hii",
+      "normalized_message": "hii",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.1225176,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "helo",
+      "normalized_message": "helo",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.1395988,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "heyy",
+      "normalized_message": "heyy",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.153335,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "hiya",
+      "normalized_message": "hiya",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.1747532,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "kya haal hai",
+      "normalized_message": "kya haal hai",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.183291,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "sun bhai",
+      "normalized_message": "sun bhai",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.1989188,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "arre yaar",
+      "normalized_message": "arre yaar",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.222681,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "chal chal",
+      "normalized_message": "chal chal",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.2333252,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "theek hai",
+      "normalized_message": "theek hai",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.2710264,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "tata",
+      "normalized_message": "tata",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.2884426,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "gtg",
+      "normalized_message": "gtg",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.3092163,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "farewell",
+      "normalized_message": "farewell",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.3344977,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "im leaving",
+      "normalized_message": "im leaving",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.349864,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "going now",
+      "normalized_message": "going now",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.3753796,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "mercy",
+      "normalized_message": "mercy",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.3940306,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "grateful",
+      "normalized_message": "grateful",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.4106977,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "thanx",
+      "normalized_message": "thanx",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.449543,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "what are you",
+      "normalized_message": "what are you",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.4825108,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "sab theek hai",
+      "normalized_message": "sab theek hai",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.498137,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "humor",
+      "normalized_message": "humor",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.51376,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "comedy",
+      "normalized_message": "comedy",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.5293882,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "witty",
+      "normalized_message": "witty",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.5606358,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "subah kitne baje se",
+      "normalized_message": "subah kitne baje se",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.5918894,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "mera parcel kahan hai",
+      "normalized_message": "mera parcel kahan hai",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.6075113,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "track karo",
+      "normalized_message": "track karo",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.6543863,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "jazzcash",
+      "normalized_message": "jazzcash",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.6700132,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "easypaisa",
+      "normalized_message": "easypaisa",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.685639,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "upi",
+      "normalized_message": "upi",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.8106358,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "wireless headphones",
+      "normalized_message": "wireless headphones",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "phone",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.8262613,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "running shoes",
+      "normalized_message": "running shoes",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "shoes",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.8418863,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "formal shoes",
+      "normalized_message": "formal shoes",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "shoes",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.8575106,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "sneakers",
+      "normalized_message": "sneakers",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "shoes",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.920011,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "sony wh-1000xm5 details",
+      "normalized_message": "sony wh-1000xm5 details",
+      "entities": {
+        "colors": [],
+        "brands": [
+          "sony"
+        ],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.9512799,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "nike ultraboost details",
+      "normalized_message": "nike ultraboost details",
+      "entities": {
+        "colors": [],
+        "brands": [
+          "nike",
+          "adidas"
+        ],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092333.9825141,
+      "stamp": "2026-08-19 03:32:13",
+      "raw_message": "full details",
+      "normalized_message": "full details",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.0606518,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "mrp",
+      "normalized_message": "mrp",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.0986314,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "do you have this",
+      "normalized_message": "do you have this",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.1315293,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "mil raha hai",
+      "normalized_message": "mil raha hai",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.1627617,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "promotion",
+      "normalized_message": "promotion",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.178403,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "discount hai kya",
+      "normalized_message": "discount hai kya",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.2408817,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "versus",
+      "normalized_message": "versus",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.2708359,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "better kaun sa hai",
+      "normalized_message": "better kaun sa hai",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.2895257,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "sizing",
+      "normalized_message": "sizing",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.3274276,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "size batao",
+      "normalized_message": "size batao",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.339096,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "fitting",
+      "normalized_message": "fitting",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.388821,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "gdpr",
+      "normalized_message": "gdpr",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.4041936,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "encryption",
+      "normalized_message": "encryption",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.4395356,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "catalogue",
+      "normalized_message": "catalogue",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.5149245,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "collection",
+      "normalized_message": "collection",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.5386767,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "email list",
+      "normalized_message": "email list",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.568198,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "branch",
+      "normalized_message": "branch",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.6341527,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "rehn de",
+      "normalized_message": "rehn de",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.6661265,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "chhor",
+      "normalized_message": "chhor",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.6837864,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "forecast",
+      "normalized_message": "forecast",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.6994195,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "is it sunny",
+      "normalized_message": "is it sunny",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.7172565,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "garmi hai",
+      "normalized_message": "garmi hai",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.759553,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "dumb",
+      "normalized_message": "dumb",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.7792046,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "moron",
+      "normalized_message": "moron",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.798481,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "loser",
+      "normalized_message": "loser",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.825035,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "scam",
+      "normalized_message": "scam",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "camera",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.8456306,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "fraud",
+      "normalized_message": "fraud",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.8676789,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "garbage",
+      "normalized_message": "garbage",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.9221146,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "what is your hobby",
+      "normalized_message": "what is your hobby",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.9555316,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "favorite color",
+      "normalized_message": "favorite color",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092334.9813817,
+      "stamp": "2026-08-19 03:32:14",
+      "raw_message": "do you have pets",
+      "normalized_message": "do you have pets",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092335.000455,
+      "stamp": "2026-08-19 03:32:15",
+      "raw_message": "tumhara ghar kahan hai",
+      "normalized_message": "tumhara ghar kahan hai",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "urdu"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092335.0208733,
+      "stamp": "2026-08-19 03:32:15",
+      "raw_message": "tumharauniversity",
+      "normalized_message": "tumharauniversity",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092335.0477633,
+      "stamp": "2026-08-19 03:32:15",
+      "raw_message": "are you conscious",
+      "normalized_message": "are you conscious",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787092335.0670686,
+      "stamp": "2026-08-19 03:32:15",
+      "raw_message": "i am excited",
+      "normalized_message": "i am excited",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787118188.5991616,
+      "stamp": "2026-08-19 10:43:08",
+      "raw_message": "iPhone chahie iPhone",
+      "normalized_message": "iPhone chahie iPhone",
+      "entities": {
+        "colors": [],
+        "brands": [
+          "apple"
+        ],
+        "budget": null,
+        "category": "phone",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787118214.5371315,
+      "stamp": "2026-08-19 10:43:34",
+      "raw_message": "i nee diphone",
+      "normalized_message": "i nee diphone",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "phone",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787118720.8532498,
+      "stamp": "2026-08-19 10:52:00",
+      "raw_message": "i want iphone",
+      "normalized_message": "i want iphone",
+      "entities": {
+        "colors": [],
+        "brands": [
+          "apple"
+        ],
+        "budget": null,
+        "category": "phone",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787118720.8706682,
+      "stamp": "2026-08-19 10:52:00",
+      "raw_message": "i want a phone",
+      "normalized_message": "i want a phone",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "phone",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787118720.8861508,
+      "stamp": "2026-08-19 10:52:00",
+      "raw_message": "give me a phone",
+      "normalized_message": "give me a phone",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "phone",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787118720.9183924,
+      "stamp": "2026-08-19 10:52:00",
+      "raw_message": "i want laptop",
+      "normalized_message": "i want laptop",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "laptop",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787118720.9621587,
+      "stamp": "2026-08-19 10:52:00",
+      "raw_message": "want headphones",
+      "normalized_message": "want headphones",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "phone",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787118720.9918354,
+      "stamp": "2026-08-19 10:52:00",
+      "raw_message": "i want shoes",
+      "normalized_message": "i want shoes",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "shoes",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787118721.010296,
+      "stamp": "2026-08-19 10:52:01",
+      "raw_message": "give me laptop",
+      "normalized_message": "give me laptop",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "laptop",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787118721.186288,
+      "stamp": "2026-08-19 10:52:01",
+      "raw_message": "order phone",
+      "normalized_message": "order phone",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": "phone",
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787119600.582357,
+      "stamp": "2026-08-19 11:06:40",
+      "raw_message": "volume",
+      "normalized_message": "volume",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787120186.6037123,
+      "stamp": "2026-08-19 11:16:26",
+      "raw_message": "fuck you",
+      "normalized_message": "fuck you",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787120197.3599904,
+      "stamp": "2026-08-19 11:16:37",
+      "raw_message": "fuck me",
+      "normalized_message": "fuck me",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787120214.6664326,
+      "stamp": "2026-08-19 11:16:54",
+      "raw_message": "you bitch",
+      "normalized_message": "you bitch",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787120222.8251076,
+      "stamp": "2026-08-19 11:17:02",
+      "raw_message": "you bharwa",
+      "normalized_message": "you bharwa",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787120288.34639,
+      "stamp": "2026-08-19 11:18:08",
+      "raw_message": "भाई मेरी बात सुनो मेरी बात सुनो",
+      "normalized_message": "भाई मेरी बात सुनो मेरी बात सुनो",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787121305.7763298,
+      "stamp": "2026-08-19 11:35:05",
+      "raw_message": "the Lego",
+      "normalized_message": "the Lego",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    },
+    {
+      "ts": 1787137688.6222026,
+      "stamp": "2026-08-19 16:08:08",
+      "raw_message": "heyy",
+      "normalized_message": "heyy",
+      "entities": {
+        "colors": [],
+        "brands": [],
+        "budget": null,
+        "category": null,
+        "priority": "general",
+        "order_id": null,
+        "language": "english"
+      },
+      "reviewed": false
+    }
+  ]
+}

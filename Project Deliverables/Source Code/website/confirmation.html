@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmed | ApBot Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background: #FAFBFC;">
+
+  
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-badge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
+        </div>
+        <span class="brand-text">ApBot<strong>Store</strong></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#shop">Catalogue</a>
+        <a href="index.html#features">AI Features</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-primary btn-sm">Continue Shopping</a>
+      </div>
+    </div>
+  </header>
+
+  
+  <main class="confirm-layout">
+    <div class="container">
+      <div class="confirm-card">
+        
+        
+        <div class="confirm-lottie-wrap">
+          <div id="confirmLottieContainer" style="width: 100%; height: 100%;"></div>
+        </div>
+
+        <div class="confirm-check-badge">✓</div>
+        <h1 class="confirm-title">Order Confirmed!</h1>
+        <p class="confirm-subtitle">
+          Thank you for shopping with us, <strong id="customerName">Customer</strong>! Your order is processing and will be dispatched shortly.
+        </p>
+
+        
+        <div class="confirm-order-id-box">
+          <span class="confirm-order-label">Your Order ID</span>
+          <span id="orderIdVal" class="confirm-order-val">APB-000000</span>
+        </div>
+
+        
+        <div class="confirm-email-notice">
+          <div style="font-size: 1.5rem; flex-shrink: 0; line-height: 1;">✉️</div>
+          <div>
+            <p>
+              <strong>Automated Support Activated:</strong> We have connected your email (<span id="customerEmail" style="font-weight: 700;">email@example.com</span>) to our <strong>ApBot Neural Agent</strong>. 
+              Our system will automatically email support manuals, AI specifications, and voice control guidelines **every 30 seconds**!
+            </p>
+          </div>
+        </div>
+
+        <div style="margin-top: 36px;">
+          <a href="index.html" class="btn btn-outline" style="padding: 12px 28px;">← Return to Storefront</a>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="js/lottie.min.js"></script>
+  <script>
+    (function() {
+      "use strict";
+
+      // Parse parameters from URL
+      const params = new URLSearchParams(window.location.search);
+      const orderId = params.get("order_id") || "APB-849120";
+      const email = params.get("email") || "customer@example.com";
+      const name = params.get("name") || "Valued Customer";
+
+      document.getElementById("orderIdVal").textContent = orderId;
+      document.getElementById("customerEmail").textContent = email;
+      document.getElementById("customerName").textContent = name;
+
+      // Initialize Welcoming Bot Animation
+      const container = document.getElementById("confirmLottieContainer");
+      if (container && typeof lottie !== "undefined") {
+        fetch("assets/welcome_ready.json")
+          .then(res => res.json())
+          .then(animationData => {
+            lottie.loadAnimation({
+              container: container,
+              renderer: "svg",
+              loop: true,
+              autoplay: true,
+              animationData: animationData
+            });
+          })
+          .catch(err => {
+            console.warn("Lottie confirm load err:", err);
+          });
+      }
+
+    })();
+  </script>
+</body>
+</html>

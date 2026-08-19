@@ -1,0 +1,277 @@
+{
+  "products": [
+    {
+      "id": "P001",
+      "name": "iPhone 15 Pro",
+      "category": "phone",
+      "brand": "Apple",
+      "price": 1099.99,
+      "old_price": 1199.99,
+      "rating": 4.8,
+      "reviews": 3241,
+      "stock": "In Stock",
+      "emoji": "📱",
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80",
+      "badge": "Best Seller",
+      "description": "A17 Pro chip, aerospace-grade titanium design and a pro-level camera system in your pocket.",
+      "specs": [
+        "6.1\" Super Retina XDR display with ProMotion",
+        "A17 Pro chip with 6-core GPU",
+        "48MP Pro camera system with 3x Telephoto",
+        "Up to 29h video playback · USB-C fast charging"
+      ]
+    },
+    {
+      "id": "P002",
+      "name": "Samsung Galaxy S24 Ultra",
+      "category": "phone",
+      "brand": "Samsung",
+      "price": 1199.99,
+      "old_price": 1299.99,
+      "rating": 4.7,
+      "reviews": 2890,
+      "stock": "In Stock",
+      "emoji": "📱",
+      "image": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=600&auto=format&fit=crop&q=80",
+      "badge": "Hot",
+      "description": "Galaxy AI meets a 200MP camera and the brightest display Samsung has ever engineered.",
+      "specs": [
+        "6.8\" QHD+ Dynamic AMOLED 2X 120Hz",
+        "Snapdragon 8 Gen 3 for Galaxy",
+        "200MP quad camera with 5x optical zoom",
+        "Built-in S Pen · Titanium frame"
+      ]
+    },
+    {
+      "id": "P003",
+      "name": "Google Pixel 8 Pro",
+      "category": "phone",
+      "brand": "Google",
+      "price": 999.99,
+      "old_price": 1099.99,
+      "rating": 4.6,
+      "reviews": 1540,
+      "stock": "In Stock",
+      "emoji": "📱",
+      "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&auto=format&fit=crop&q=80",
+      "badge": "AI Choice",
+      "description": "Google's AI-first flagship with Best Take, Magic Audio Eraser, and Pro camera controls.",
+      "specs": [
+        "6.7\" Super Actua LTPO OLED 120Hz",
+        "Google Tensor G3 security chip",
+        "50MP triple pro camera with 30x Super Res Zoom",
+        "7 years of full OS & security updates"
+      ]
+    },
+    {
+      "id": "P004",
+      "name": "MacBook Air 13\" M3",
+      "category": "laptop",
+      "brand": "Apple",
+      "price": 1099.0,
+      "old_price": 1299.0,
+      "rating": 4.9,
+      "reviews": 4102,
+      "stock": "In Stock",
+      "emoji": "💻",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&auto=format&fit=crop&q=80",
+      "badge": "Best Seller",
+      "description": "Blazing-fast M3 performance, up to 18 hours of battery and a stunning Liquid Retina display.",
+      "specs": [
+        "Apple M3 chip (8-core CPU / 10-core GPU)",
+        "13.6\" Liquid Retina with True Tone",
+        "Up to 18h battery life · MagSafe 3",
+        "Fanless & 100% silent design"
+      ]
+    },
+    {
+      "id": "P005",
+      "name": "Dell XPS 13 Plus",
+      "category": "laptop",
+      "brand": "Dell",
+      "price": 1299.99,
+      "old_price": 1499.99,
+      "rating": 4.5,
+      "reviews": 976,
+      "stock": "In Stock",
+      "emoji": "💻",
+      "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&auto=format&fit=crop&q=80",
+      "badge": "Pro Choice",
+      "description": "Futuristic ultrabook with seamless glass haptic touchpad, edge-to-edge keyboard and 3.5K OLED.",
+      "specs": [
+        "13.4\" 3.5K OLED InfinityEdge touch",
+        "Intel Core i7-1360P 12-Core Processor",
+        "32GB LPDDR5 RAM / 1TB NVMe SSD",
+        "CNC machined aluminum body"
+      ]
+    },
+    {
+      "id": "P006",
+      "name": "ASUS ROG Strix Gaming Laptop",
+      "category": "laptop",
+      "brand": "ASUS",
+      "price": 1799.99,
+      "old_price": 1999.99,
+      "rating": 4.7,
+      "reviews": 2103,
+      "stock": "In Stock",
+      "emoji": "💻",
+      "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600&auto=format&fit=crop&q=80",
+      "badge": "Gamers Pick",
+      "description": "Next-gen RTX 4070 graphics and a 240Hz ROG Nebula display engineered for esports supremacy.",
+      "specs": [
+        "16\" QHD+ 240Hz ROG Nebula HDR display",
+        "NVIDIA GeForce RTX 4070 8GB GDDR6",
+        "Intel Core i9-13980HX 24-core CPU",
+        "ROG Intelligent Cooling with Liquid Metal"
+      ]
+    },
+    {
+      "id": "P007",
+      "name": "Sony WH-1000XM5",
+      "category": "headphones",
+      "brand": "Sony",
+      "price": 399.99,
+      "old_price": 449.99,
+      "rating": 4.9,
+      "reviews": 5230,
+      "stock": "In Stock",
+      "emoji": "🎧",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+      "badge": "Best Seller",
+      "description": "Industry-leading noise cancellation with two processors and 8 microphones for pure silence.",
+      "specs": [
+        "Auto NC Optimizer & Integrated Processor V1",
+        "30h battery with 3-min quick charge (3h playback)",
+        "Hi-Res Audio Wireless with LDAC",
+        "Speak-to-Chat & Multipoint connection"
+      ]
+    },
+    {
+      "id": "P008",
+      "name": "AirPods Pro (2nd Gen)",
+      "category": "headphones",
+      "brand": "Apple",
+      "price": 249.0,
+      "old_price": 279.0,
+      "rating": 4.8,
+      "reviews": 8900,
+      "stock": "In Stock",
+      "emoji": "🎧",
+      "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600&auto=format&fit=crop&q=80",
+      "badge": "Hot",
+      "description": "Apple H2 chip delivers 2x more Active Noise Cancellation and Adaptive Audio transparency.",
+      "specs": [
+        "Next-gen H2 headphone chip",
+        "Personalized Spatial Audio with dynamic head tracking",
+        "Up to 30h total listening time with MagSafe Case",
+        "Dust, sweat, and water resistant (IP54)"
+      ]
+    },
+    {
+      "id": "P009",
+      "name": "Bose QuietComfort Ultra",
+      "category": "headphones",
+      "brand": "Bose",
+      "price": 429.0,
+      "old_price": 479.0,
+      "rating": 4.7,
+      "reviews": 3340,
+      "stock": "In Stock",
+      "emoji": "🎧",
+      "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&auto=format&fit=crop&q=80",
+      "badge": "Premium ANC",
+      "description": "Spatialized audio, world-class noise cancellation, and CustomTune technology shaped to your ears.",
+      "specs": [
+        "Bose Immersive Audio Spatial Experience",
+        "CustomTune personalized sound calibration",
+        "Quiet, Aware, and Immersion modes",
+        "24h battery life · Ultra-plush comfort"
+      ]
+    },
+    {
+      "id": "P010",
+      "name": "Apple Watch Series 9",
+      "category": "smartwatch",
+      "brand": "Apple",
+      "price": 399.0,
+      "old_price": 429.0,
+      "rating": 4.8,
+      "reviews": 6720,
+      "stock": "In Stock",
+      "emoji": "⌚",
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600&auto=format&fit=crop&q=80",
+      "badge": "Best Seller",
+      "description": "Powerful S9 SiP chip with magic Double Tap gesture and brilliant 2000-nit Always-On display.",
+      "specs": [
+        "Always-On Retina Display (up to 2000 nits)",
+        "S9 SiP with 4-core Neural Engine",
+        "ECG, Blood Oxygen & Temperature sensing",
+        "Crash Detection & Fall Detection"
+      ]
+    },
+    {
+      "id": "P011",
+      "name": "Samsung Galaxy Watch 6 Classic",
+      "category": "smartwatch",
+      "brand": "Samsung",
+      "price": 349.99,
+      "old_price": 399.99,
+      "rating": 4.6,
+      "reviews": 2870,
+      "stock": "In Stock",
+      "emoji": "⌚",
+      "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&auto=format&fit=crop&q=80",
+      "badge": "Classic",
+      "description": "Timeless rotating bezel, sapphire crystal glass, and advanced personalized health coaching.",
+      "specs": [
+        "Iconic Rotating Physical Bezel",
+        "Sapphire Crystal glass display",
+        "Advanced Sleep Coaching & ECG monitoring",
+        "5ATM + IP68 water & dust resistance"
+      ]
+    },
+    {
+      "id": "P012",
+      "name": "Nike Air Max 270 React",
+      "category": "shoes",
+      "brand": "Nike",
+      "price": 150.0,
+      "old_price": 170.0,
+      "rating": 4.5,
+      "reviews": 4510,
+      "stock": "In Stock",
+      "emoji": "👟",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+      "badge": "Top Trend",
+      "description": "Nike's biggest heel Air unit combined with lightweight Nike React foam for unbelievable bounce.",
+      "specs": [
+        "270° Max Air unit in heel",
+        "Nike React technology for smooth ride",
+        "Lightweight layered no-sew mesh upper",
+        "Durable rubber outsole traction"
+      ]
+    },
+    {
+      "id": "P013",
+      "name": "Adidas Ultraboost Light",
+      "category": "shoes",
+      "brand": "Adidas",
+      "price": 189.0,
+      "old_price": 210.0,
+      "rating": 4.7,
+      "reviews": 3890,
+      "stock": "In Stock",
+      "emoji": "👟",
+      "image": "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=600&auto=format&fit=crop&q=80",
+      "badge": "Eco Choice",
+      "description": "30% lighter Boost material with epic energy return and foot-hugging Primeknit+ FORGED upper.",
+      "specs": [
+        "Lightest BOOST foam ever made",
+        "Linear Energy Push system (LEP)",
+        "Primeknit+ FORGED textile upper",
+        "Continental Better Rubber outsole"
+      ]
+    }
+  ]
+}

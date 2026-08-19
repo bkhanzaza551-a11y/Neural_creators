@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | ApBot Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background: #FAFBFC;">
+
+  
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-badge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
+        </div>
+        <span class="brand-text">ApBot<strong>Store</strong></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#shop">Catalogue</a>
+        <a href="index.html#features">AI Features</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-outline btn-sm">← Back to Shop</a>
+      </div>
+    </div>
+  </header>
+
+  
+  <main class="checkout-layout" style="padding: 60px 0;">
+    <div class="container">
+      <div class="checkout-header-modern" style="margin-bottom: 40px; text-align: center;">
+        <h1 style="font-family: 'Sora', sans-serif; font-size: 2.2rem; font-weight: 800; color: #0f172a; margin-bottom: 8px;">Secure Checkout</h1>
+        <p style="color: #64748b; font-size: 1.05rem;">Complete your purchase securely. Powered by ApPay™.</p>
+      </div>
+
+      <div class="checkout-modern-grid">
+        
+        
+        <div class="checkout-forms-wrapper">
+          
+          
+          <div class="checkout-card premium-checkout-card">
+            <h2 class="checkout-title">1. Shipping Information</h2>
+            <form id="checkoutForm">
+              <div class="checkout-form-group">
+                <label for="fullName">Full Name</label>
+                <input id="fullName" class="checkout-input premium-input" type="text" placeholder="John Doe" required />
+              </div>
+              <div class="checkout-form-group">
+                <label for="customerEmail">Email Address</label>
+                <input id="customerEmail" class="checkout-input premium-input" type="email" placeholder="john@example.com" required />
+              </div>
+              <div class="checkout-form-group">
+                <label for="shippingAddress">Shipping Address</label>
+                <input id="shippingAddress" class="checkout-input premium-input" type="text" placeholder="123 Main Street" required />
+              </div>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                <div class="checkout-form-group">
+                  <label for="shippingCity">City</label>
+                  <input id="shippingCity" class="checkout-input premium-input" type="text" placeholder="New York" required />
+                </div>
+                <div class="checkout-form-group">
+                  <label for="postalCode">Postal Code</label>
+                  <input id="postalCode" class="checkout-input premium-input" type="text" placeholder="10001" required />
+                </div>
+              </div>
+            </form>
+          </div>
+
+          
+          <div class="checkout-card premium-checkout-card">
+            <h2 class="checkout-title">2. Payment Method</h2>
+            
+            
+            <div class="visual-card-wrapper holographic-card">
+              <div class="card-logo-row">
+                <div class="card-chip"></div>
+                <span class="card-brand-logo">ApPay</span>
+              </div>
+              <div id="visualCardNum" class="visual-card-number">•••• •••• •••• ••••</div>
+              <div class="visual-card-footer">
+                <div>
+                  <div class="card-meta-label">Card Holder</div>
+                  <div id="visualCardHolder" class="card-meta-value">John Doe</div>
+                </div>
+                <div>
+                  <div class="card-meta-label">Expires</div>
+                  <div id="visualCardExpiry" class="card-meta-value">MM/YY</div>
+                </div>
+              </div>
+            </div>
+
+            
+            <div class="checkout-form-group">
+              <label for="cardNumber">Card Number</label>
+              <input id="cardNumber" class="checkout-input premium-input" type="text" placeholder="4000 1234 5678 9010" maxlength="19" required />
+            </div>
+            <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px;">
+              <div class="checkout-form-group">
+                <label for="cardExpiry">Expiration Date</label>
+                <input id="cardExpiry" class="checkout-input premium-input" type="text" placeholder="MM/YY" maxlength="5" required />
+              </div>
+              <div class="checkout-form-group">
+                <label for="cardCvv">CVV</label>
+                <input id="cardCvv" class="checkout-input premium-input" type="password" placeholder="•••" maxlength="3" required />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="checkout-summary-wrapper">
+          <div class="checkout-card premium-checkout-card order-summary-box">
+            <h2 class="checkout-title">Order Summary</h2>
+            <div id="summaryItemsList" class="summary-items-list">
+              
+            </div>
+            
+            <div class="cart-summary-divider"></div>
+            <div class="cart-summary-row">
+              <span>Subtotal</span>
+              <span id="summarySubtotal" style="font-weight: 600; color: #0f172a;">$0.00</span>
+            </div>
+            <div class="cart-summary-row">
+              <span>Shipping</span>
+              <span class="shipping-free" style="color: #10b981; font-weight: 700; background: #d1fae5; padding: 2px 8px; border-radius: 4px;">FREE EXPRESS</span>
+            </div>
+            <div class="cart-summary-divider"></div>
+            <div class="cart-summary-row total-row">
+              <span style="font-size: 1.2rem; font-weight: 800; color: #0f172a;">Total</span>
+              <span id="summaryTotal" style="font-size: 1.4rem; font-weight: 800; color: #2563eb;">$0.00</span>
+            </div>
+
+            <button id="placeOrderBtn" class="btn btn-primary btn-lg btn-block premium-place-order-btn">
+              <span>Confirm &amp; Place Order</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <div class="secure-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>SSL Secure &amp; Encrypted Payment</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  
+  <script>
+    (function() {
+      "use strict";
+
+      const $ = (s) => document.querySelector(s);
+      
+      // Load cart items
+      let cart = [];
+      try {
+        cart = JSON.parse(localStorage.getItem("apbot_cart") || "[]");
+      } catch(e) {
+        cart = [];
+      }
+
+      if (cart.length === 0) {
+        window.location.href = "index.html";
+        return;
+      }
+
+      // Render summary
+      const itemsList = $("#summaryItemsList");
+      let subtotal = 0;
+      cart.forEach(item => {
+        subtotal += item.price * item.qty;
+        const row = document.createElement("div");
+        row.className = "summary-item-row";
+        row.innerHTML = `
+          <div class="summary-item-info">
+            <span class="summary-item-name">${item.name}</span>
+            <span class="summary-item-qty">x${item.qty}</span>
+          </div>
+          <span class="summary-item-price">$${(item.price * item.qty).toLocaleString(undefined, {minimumFractionDigits: 2})}</span>
+        `;
+        itemsList.appendChild(row);
+      });
+
+      let promoDiscount = parseFloat(localStorage.getItem("apbot_promo")) || 0;
+      let finalTotal = subtotal;
+
+      $("#summarySubtotal").textContent = `$${subtotal.toLocaleString(undefined, {minimumFractionDigits: 2})}`;
+      
+      if (promoDiscount > 0) {
+        const discountAmt = subtotal * promoDiscount;
+        finalTotal = subtotal - discountAmt;
+        
+        const discountRow = document.createElement("div");
+        discountRow.className = "summary-item-row";
+        discountRow.style.color = "#10B981";
+        discountRow.innerHTML = `
+          <div class="summary-item-info">
+            <span class="summary-item-name">AI Promo (10% OFF)</span>
+          </div>
+          <span class="summary-item-price">-$${discountAmt.toLocaleString(undefined, {minimumFractionDigits: 2})}</span>
+        `;
+        itemsList.appendChild(discountRow);
+      }
+
+      $("#summaryTotal").textContent = `$${finalTotal.toLocaleString(undefined, {minimumFractionDigits: 2})}`;
+
+      // Toast helper
+      function toast(msg) {
+        const box = $("#toast");
+        box.textContent = msg;
+        box.classList.add("show");
+        setTimeout(() => box.classList.remove("show"), 3500);
+      }
+
+      // Sync visual credit card details
+      const cNumberInput = $("#cardNumber");
+      const cExpiryInput = $("#cardExpiry");
+      const cNameInput = $("#fullName");
+
+      cNumberInput.addEventListener("input", (e) => {
+        let val = e.target.value.replace(/\s+/g, '').replace(/[^0-9]/gi, '');
+        let formatted = "";
+        for (let i = 0; i < val.length; i++) {
+          if (i > 0 && i % 4 === 0) formatted += " ";
+          formatted += val[i];
+        }
+        e.target.value = formatted;
+        $("#visualCardNum").textContent = formatted || "•••• •••• •••• ••••";
+      });
+
+      cExpiryInput.addEventListener("input", (e) => {
+        let val = e.target.value.replace(/\s+/g, '').replace(/[^0-9]/gi, '');
+        if (val.length === 1 && val[0] > '1') {
+          val = '0' + val;
+        }
+        if (val.length >= 2) {
+          let mStr = val.substring(0, 2);
+          let month = parseInt(mStr, 10);
+          if (month > 12) {
+            val = '12' + val.substring(2);
+          } else if (month === 0 && val.length === 2) {
+            val = '01' + val.substring(2);
+          }
+          val = val.substring(0, 2) + "/" + val.substring(2, 4);
+        }
+        e.target.value = val;
+        $("#visualCardExpiry").textContent = val || "MM/YY";
+      });
+
+      cNameInput.addEventListener("input", (e) => {
+        $("#visualCardHolder").textContent = e.target.value || "John Doe";
+      });
+
+      // Handle checkout submission
+      const placeOrderBtn = $("#placeOrderBtn");
+      placeOrderBtn.addEventListener("click", () => {
+        const fields = [
+          { el: $("#fullName"), name: "Full Name" },
+          { el: $("#customerEmail"), name: "Email Address" },
+          { el: $("#shippingAddress"), name: "Shipping Address" },
+          { el: $("#shippingCity"), name: "City" },
+          { el: $("#postalCode"), name: "Postal Code" },
+          { el: $("#cardNumber"), name: "Card Number" },
+          { el: $("#cardExpiry"), name: "Expiration Date" },
+          { el: $("#cardCvv"), name: "CVV" }
+        ];
+
+        for (let field of fields) {
+          if (!field.el || !field.el.value.trim()) {
+            toast(`⚠️ Please fill in the "${field.name}" field!`);
+            if (field.el) field.el.focus();
+            return;
+          }
+        }
+
+        const name = $("#fullName").value.trim();
+        const email = $("#customerEmail").value.trim();
+        const address = $("#shippingAddress").value.trim();
+        const city = $("#shippingCity").value.trim();
+        const postal = $("#postalCode").value.trim();
+        const card = $("#cardNumber").value.trim();
+        const exp = $("#cardExpiry").value.trim();
+        const cvv = $("#cardCvv").value.trim();
+
+        placeOrderBtn.disabled = true;
+        placeOrderBtn.innerHTML = "<span>Processing Order...</span>";
+
+        const orderPayload = {
+          customer: name,
+          email: email,
+          address: `${address}, ${city}, ${postal}`,
+          items: cart.map(i => ({ name: i.name, qty: i.qty, price: i.price })),
+          total: finalTotal
+        };
+
+        const API_BASE = (window.location.protocol === "file:" || !window.location.port)
+          ? "http://127.0.0.1:5000"
+          : "";
+
+        fetch(API_BASE + "/api/checkout", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(orderPayload)
+        })
+        .then(res => {
+          if (!res.ok) throw new Error("Server error placing order");
+          return res.json();
+        })
+        .then(data => {
+          if (data.ok) {
+            // Clear cart
+            localStorage.removeItem("apbot_cart");
+            // Redirect to confirmation page
+            window.location.href = `confirmation.html?order_id=${data.order_id}&email=${encodeURIComponent(email)}&name=${encodeURIComponent(name)}`;
+          } else {
+            throw new Error(data.error || "Order placement failed");
+          }
+        })
+        .catch(err => {
+          toast("❌ " + err.message);
+          placeOrderBtn.disabled = false;
+          placeOrderBtn.innerHTML = "<span>Confirm &amp; Place Order</span>";
+        });
+
+      });
+
+    })();
+  </script>
+</body>
+</html>

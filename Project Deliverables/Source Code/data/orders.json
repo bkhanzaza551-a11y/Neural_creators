@@ -1,0 +1,163 @@
+{
+  "orders": [
+    {
+      "id": "APB-849120",
+      "customer": "Ayesha Khan",
+      "email": "ayesha@example.com",
+      "items": [
+        {
+          "name": "MacBook Air 13\" M3",
+          "qty": 1,
+          "price": 1099.0
+        }
+      ],
+      "total": 1099.0,
+      "status": "shipped",
+      "payment": "paid",
+      "eta": "2026-08-18",
+      "placed_at": "2026-08-10",
+      "address": "House 21, Gulberg III, Lahore"
+    },
+    {
+      "id": "APB-851002",
+      "customer": "Hamza Ali",
+      "email": "hamza@example.com",
+      "items": [
+        {
+          "name": "Sony WH-1000XM5",
+          "qty": 1,
+          "price": 399.99
+        },
+        {
+          "name": "AirPods Pro (2nd Gen)",
+          "qty": 1,
+          "price": 249.0
+        }
+      ],
+      "total": 648.99,
+      "status": "delivered",
+      "payment": "paid",
+      "eta": "2026-08-12",
+      "placed_at": "2026-08-05",
+      "address": "Flat 4B, DHA Phase 5, Karachi"
+    },
+    {
+      "id": "APB-847773",
+      "customer": "Sara Tariq",
+      "email": "sara@example.com",
+      "items": [
+        {
+          "name": "iPhone 15 Pro",
+          "qty": 1,
+          "price": 1099.99
+        },
+        {
+          "name": "Apple Watch Series 9",
+          "qty": 1,
+          "price": 399.0
+        }
+      ],
+      "total": 1498.99,
+      "status": "processing",
+      "payment": "paid",
+      "eta": "2026-08-20",
+      "placed_at": "2026-08-13",
+      "address": "Street 9, F-8 Markaz, Islamabad"
+    },
+    {
+      "id": "APB-852114",
+      "customer": "Bilal Ahmed",
+      "email": "bilal@example.com",
+      "items": [
+        {
+          "name": "ASUS ROG Strix Gaming Laptop",
+          "qty": 1,
+          "price": 1799.99
+        }
+      ],
+      "total": 1799.99,
+      "status": "pending",
+      "payment": "unpaid",
+      "eta": "2026-08-22",
+      "placed_at": "2026-08-14",
+      "address": "Bahria Town, Phase 4, Rawalpindi"
+    },
+    {
+      "id": "APB-849003",
+      "customer": "Mariam Shah",
+      "email": "mariam@example.com",
+      "items": [
+        {
+          "name": "Nike Air Max 270",
+          "qty": 2,
+          "price": 150.0
+        },
+        {
+          "name": "Adidas Ultraboost 22",
+          "qty": 1,
+          "price": 180.0
+        }
+      ],
+      "total": 480.0,
+      "status": "cancelled",
+      "payment": "refunded",
+      "eta": null,
+      "placed_at": "2026-08-02",
+      "address": "Model Town, Lahore"
+    },
+    {
+      "id": "APB-850908",
+      "customer": "Usman Raza",
+      "email": "usman@example.com",
+      "items": [
+        {
+          "name": "Bose QuietComfort 45",
+          "qty": 1,
+          "price": 329.0
+        }
+      ],
+      "total": 329.0,
+      "status": "shipped",
+      "payment": "paid",
+      "eta": "2026-08-17",
+      "placed_at": "2026-08-11",
+      "address": "G-11/3, Islamabad"
+    },
+    {
+      "id": "APB-846401",
+      "customer": "Zainab Fatima",
+      "email": "zainab@example.com",
+      "items": [
+        {
+          "name": "Samsung Galaxy S24 Ultra",
+          "qty": 1,
+          "price": 1199.99
+        }
+      ],
+      "total": 1199.99,
+      "status": "processing",
+      "payment": "paid",
+      "eta": "2026-08-19",
+      "placed_at": "2026-08-13",
+      "address": "University Road, Peshawar"
+    },
+    {
+      "id": "APB-845210",
+      "customer": "Ahmed Hassan",
+      "email": "ahmed@example.com",
+      "items": [
+        {
+          "name": "Google Pixel 8 Pro",
+          "qty": 1,
+          "price": 999.99
+        }
+      ],
+      "total": 999.99,
+      "status": "delivered",
+      "payment": "paid",
+      "eta": "2026-08-10",
+      "placed_at": "2026-08-03",
+      "address": "Cantt, Sialkot"
+    }
+  ]
+}

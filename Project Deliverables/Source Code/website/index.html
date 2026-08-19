@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApBot Store — AI &amp; Machine Learning Mania</title>
+  <meta name="description" content="ApBot Store — Next-Gen AI & ML Conversational E-Commerce Assistant powered by Deep Learning, TensorFlow & NLTK." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  
+  <script src="js/lottie.min.js"></script>
+  
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"></script>
+</head>
+<body data-theme="light">
+  
+  <div id="sitePreloader">
+    <div style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+      <div id="preloaderLottie" style="width: 160px; height: 160px;"></div>
+      <h2 style="font-family: 'Sora', sans-serif; font-size: 1.5rem; font-weight: 700; color: #1D4ED8; margin-top: -10px; letter-spacing: 0.5px;">ApBot Store</h2>
+    </div>
+  </div>
+
+  <div class="bg-decor" aria-hidden="true">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+  </div>
+
+  
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-badge brand-logo-lottie"></div>
+        <span class="brand-text">ApBot<strong>Store</strong></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Catalogue</a>
+        <a href="about.html">AI Specs</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="navWishlistBtn" class="btn btn-outline btn-sm cart-btn" style="position:relative; display:flex; align-items:center; gap:6px; border-color:#E11D48; color:#E11D48;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span id="wishlistCountBadge" class="cart-count-badge" style="background:#E11D48;">0</span>
+        </button>
+        <button id="navCartBtn" class="btn btn-outline btn-sm cart-btn" style="position:relative; display:flex; align-items:center; gap:6px;">
+          <svg class="lucide lucide-shopping-cart" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          <span id="cartCountBadge" class="cart-count-badge">0</span>
+        </button>
+        <a href="admin/" class="btn btn-outline btn-sm" style="display:flex; align-items:center; gap:6px; text-decoration:none; border-color:#DC2626; color:#DC2626;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>SuperAdmin</span>
+        </a>
+        <button id="navChatBtn" class="btn btn-primary btn-sm">
+          <span class="pulse-green-dot"></span>
+          <span>Ask AI Bot</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  
+  <section id="home" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-icon">⚡</span>
+          <span>Enterprise AI &amp; ML Showcase</span>
+        </div>
+
+        <h1 class="hero-title">
+          Smart Shopping with <span class="gradient-text">ApBot AI</span> Assistant
+        </h1>
+
+        <p class="hero-description">
+          Discover a smarter way to shop. ApBot uses state-of-the-art neural dialogue models to guide you to the perfect products, track active orders, and handle returns instantly—all via smooth text and real-time voice.
+        </p>
+
+        
+        <div class="hero-prompts-box">
+          <span class="prompts-label">
+            <i data-lucide="sparkles" style="width: 13px; height: 13px; margin-right: 4px; vertical-align: -2px; color: #D97706;"></i>
+            <span>Suggested Prompts</span>
+          </span>
+          <div class="prompt-pills">
+            <button class="prompt-pill" data-ask="Recommend a laptop under $1200 for programming">
+              <i data-lucide="laptop" style="width: 14px; height: 14px;"></i>
+              <span>Coding Laptop under $1200</span>
+            </button>
+            <button class="prompt-pill" data-ask="Compare iPhone 15 Pro vs Samsung S24 Ultra">
+              <i data-lucide="git-compare" style="width: 14px; height: 14px;"></i>
+              <span>iPhone vs Samsung S24</span>
+            </button>
+            <button class="prompt-pill" data-ask="Track my order APB-849120">
+              <i data-lucide="package" style="width: 14px; height: 14px;"></i>
+              <span>Track Order APB-849120</span>
+            </button>
+            <button class="prompt-pill" data-ask="What is your return policy?">
+              <i data-lucide="rotate-ccw" style="width: 14px; height: 14px;"></i>
+              <span>Return Policy</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-cta-group">
+          <button id="heroChatBtn" class="btn btn-primary btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span>Talk to ApBot</span>
+          </button>
+          <a href="products.html" class="btn btn-outline btn-lg">
+            <span>Explore Products</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <strong>35+</strong>
+            <span>NLU Intent Classes</span>
+          </div>
+          <div class="metric-item">
+            <strong>99.0%</strong>
+            <span>Model Accuracy</span>
+          </div>
+          <div class="metric-item">
+            <strong>&lt; 50ms</strong>
+            <span>Inference Latency</span>
+          </div>
+          <div class="metric-item">
+            <strong>🎙️ Voice</strong>
+            <span>Multimodal STT/TTS</span>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="hero-showcase">
+        <div id="welcomeLottieContainer" class="hero-welcome-lottie"></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="catalogue-section" style="padding: 60px 0;">
+    <div class="container" style="background: rgba(255, 255, 255, 0.65); border: 1.5px solid rgba(226, 232, 240, 0.8); border-radius: 24px; padding: 40px; backdrop-filter: blur(16px); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.015);">
+      
+      <style>
+        .catalogue-promo-grid {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 32px;
+          align-items: center;
+          text-align: left;
+        }
+        @media(min-width: 768px) {
+          .catalogue-promo-grid {
+            grid-template-columns: 1.2fr 0.8fr;
+          }
+        }
+      </style>
+      <div class="catalogue-promo-grid">
+        <div>
+          <span class="sub-badge" style="margin-bottom: 12px; display: inline-block;">Interactive Catalogue</span>
+          <h2 style="font-family:'Sora',sans-serif; color:var(--primary); font-size:1.8rem; font-weight:800; margin-bottom:12px;">Explore Our NLU-Indexed Inventory</h2>
+          <p style="color:var(--text-muted); margin-bottom:24px; font-size:0.95rem; line-height:1.6;">
+            Browse our full flagship catalogue, view real-time NLU matching scores, and use our advanced drag-and-select comparison workbench to evaluate specs side-by-side.
+          </p>
+          <a href="products.html" class="btn btn-primary btn-lg" style="display:inline-flex; align-items:center; gap:8px;">
+            <span>Go to Catalogue &amp; Advisor</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        
+        
+        <div class="lottie-fallback-mock" style="background: #FFF; border: 1.5px solid rgba(226, 232, 240, 0.9); border-radius: 20px; padding: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.03); max-width:320px; margin:0 auto; width:100%; box-sizing:border-box;">
+          <div style="font-weight: 800; font-size: 0.72rem; color: #1D4ED8; text-transform: uppercase; margin-bottom: 12px; display: flex; align-items: center; gap: 4px; justify-content:space-between;">
+            <span>⚖️ AI COMPARISON ADVISOR</span>
+            <span style="background:#DCFCE7; color:#15803D; font-size:0.65rem; padding:2px 6px; border-radius:4px;">ACTIVE</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; gap: 10px; margin-bottom: 16px;">
+            <div style="border: 1.5px solid var(--border); border-radius: 10px; padding: 10px; width: 50%; text-align: center; font-size: 0.75rem;">
+              <div style="font-weight: 800; color:var(--text);">iPhone 15 Pro</div>
+              <div style="color:var(--text-muted); font-size: 0.68rem; margin-top:2px;">$1,099.99</div>
+            </div>
+            <div style="border: 1.5px solid var(--border); border-radius: 10px; padding: 10px; width: 50%; text-align: center; font-size: 0.75rem;">
+              <div style="font-weight: 800; color:var(--text);">Galaxy S24 Ultra</div>
+              <div style="color:var(--text-muted); font-size: 0.68rem; margin-top:2px;">$1,199.99</div>
+            </div>
+          </div>
+          <div style="background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 10px; padding: 12px; font-size: 0.74rem; color: #1E40AF; line-height: 1.4; text-align:left;">
+            <strong>AI Verdict:</strong> Choose iPhone 15 Pro to save $100 and match your advanced camera focus!
+          </div>
+        </div>
+
+        
+        <div id="promoLottieContainer" style="display: none; width:100%; max-width:320px; height:240px; margin:0 auto;"></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="shop-section" style="margin-bottom: 80px;">
+    <div class="container">
+      <div class="section-header" style="text-align: center; margin-bottom: 40px;">
+        <span class="section-subtitle">
+          <i data-lucide="award" style="width: 14px; height: 14px; margin-right: 4px; vertical-align:-2px;"></i>
+          <span>Featured Selection</span>
+        </span>
+        <h2 class="section-title">Trending Tech Products</h2>
+        <p class="section-desc">Discover the season's most-wanted gadgets, analyzed and recommended in real-time by ApBot AI.</p>
+      </div>
+
+      
+      <div id="featuredProductGrid" class="products-grid" style="margin-bottom: 40px;">
+        
+      </div>
+
+      
+      <div style="text-align: center;">
+        <a href="products.html" class="btn btn-outline btn-lg" style="gap: 8px; font-weight: 700; border-radius: 99px; padding: 14px 36px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none;">
+          <span>View All Catalogue</span>
+          <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="features" class="features-section" style="padding: 80px 0;">
+    <div class="container">
+      <div class="features-split-grid">
+        
+        <div class="features-left-col">
+          <span class="sub-badge">System Specifications</span>
+          <h2 style="font-family:'Sora',sans-serif; color:var(--text); font-size:2.2rem; font-weight:800; margin:16px 0; line-height:1.2;">Why ApBot Stands Out</h2>
+          <p style="color:var(--text-muted); font-size:0.96rem; line-height:1.6; margin-bottom:24px; max-width:440px;">
+            Engineered for modern e-commerce excellence with dual-engine architecture, NLP pipelines and voice capabilities.
+          </p>
+          
+          
+          <div style="background: rgba(255, 255, 255, 0.45); border: 1.5px solid rgba(226, 232, 240, 0.6); border-radius: 24px; padding: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.012); margin-top: 15px; box-sizing: border-box; width: 100%;">
+            
+            <div id="featuresLottieContainer" style="display: none; width:100%; height:300px; margin:0 auto;"></div>
+            
+            
+            <div class="features-lottie-fallback" style="height: 300px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; box-sizing: border-box; padding: 20px;">
+              <div style="width:72px; height:72px; border-radius:50%; background:rgba(29, 78, 216, 0.05); border:1.5px solid rgba(29, 78, 216, 0.15); display:flex; align-items:center; justify-content:center; margin-bottom:16px;">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <h4 style="font-family:'Sora',sans-serif; font-weight:800; color:var(--text); margin: 0 0 8px; font-size:1.05rem;">Interactive System Engine</h4>
+              <p style="color:var(--text-muted); font-size:0.8rem; margin:0; line-height:1.45; max-width:260px;">
+                Place your custom animation json file at <strong>assets/features_ready.json</strong> to render it here!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="features-right-col">
+          <div class="features-right-grid">
+            <div class="feature-box-compact">
+              <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                <div class="feat-icon-box" style="background:#FDF2F8; border:1px solid #FBCFE8; color:#DB2777; width:34px; height:34px; border-radius:8px; font-size:1.1rem; margin-bottom:0;">🧠</div>
+                <h3 style="font-size:1.02rem; font-weight:800; color:var(--text); margin:0;">Deep Learning NLU</h3>
+              </div>
+              <p style="color:var(--text-muted); font-size:0.84rem; line-height:1.45; margin:0 0 12px; flex:1;">Keras/TensorFlow neural network classifies 35+ intents using tokenization, lemmatization and Bag-of-Words vectors.</p>
+              <span class="feat-tag" style="background:#FDF2F8; border-color:#FBCFE8; color:#DB2777; align-self:flex-start; font-size:0.68rem; padding:2px 8px;">100% Eval Pass</span>
+            </div>
+
+            <div class="feature-box-compact">
+              <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                <div class="feat-icon-box" style="background:#F5F3FF; border:1px solid #DDD6FE; color:#7C3AED; width:34px; height:34px; border-radius:8px; font-size:1.1rem; margin-bottom:0;">🎙️</div>
+                <h3 style="font-size:1.02rem; font-weight:800; color:var(--text); margin:0;">Multimodal Voice AI</h3>
+              </div>
+              <p style="color:var(--text-muted); font-size:0.84rem; line-height:1.45; margin:0 0 12px; flex:1;">Integrated Speech-to-Text microphone input and real-time Text-to-Speech synthesis with pronunciation overrides.</p>
+              <span class="feat-tag" style="background:#F5F3FF; border-color:#DDD6FE; color:#7C3AED; align-self:flex-start; font-size:0.68rem; padding:2px 8px;">Zero-Latency Audio</span>
+            </div>
+
+            <div class="feature-box-compact">
+              <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                <div class="feat-icon-box" style="background:#FFF7ED; border:1px solid #FFEDD5; color:#EA580C; width:34px; height:34px; border-radius:8px; font-size:1.1rem; margin-bottom:0;">📦</div>
+                <h3 style="font-size:1.02rem; font-weight:800; color:var(--text); margin:0;">Order Tracking</h3>
+              </div>
+              <p style="color:var(--text-muted); font-size:0.84rem; line-height:1.45; margin:0 0 12px; flex:1;">Regex-powered entity extraction parses tracking codes like <code>APB-849120</code> and provides shipment status.</p>
+              <span class="feat-tag" style="background:#FFF7ED; border-color:#FFEDD5; color:#EA580C; align-self:flex-start; font-size:0.68rem; padding:2px 8px;">Entity Resolution</span>
+            </div>
+
+            <div class="feature-box-compact">
+              <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                <div class="feat-icon-box" style="background:#F1F5F9; border:1px solid #E2E8F0; color:#475569; width:34px; height:34px; border-radius:8px; font-size:1.1rem; margin-bottom:0;">⚙️</div>
+                <h3 style="font-size:1.02rem; font-weight:800; color:var(--text); margin:0;">Dual Fallback Engine</h3>
+              </div>
+              <p style="color:var(--text-muted); font-size:0.84rem; line-height:1.45; margin:0 0 12px; flex:1;">TensorFlow Keras model with a pure NumPy MLP + Adam optimizer fallback so the system runs on any environment.</p>
+              <span class="feat-tag" style="background:#F1F5F9; border-color:#E2E8F0; color:#475569; align-self:flex-start; font-size:0.68rem; padding:2px 8px;">Zero-Dependency</span>
+            </div>
+
+            <div class="feature-box-compact">
+              <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                <div class="feat-icon-box" style="background:#ECFDF5; border:1px solid #A7F3D0; color:#059669; width:34px; height:34px; border-radius:8px; font-size:1.1rem; margin-bottom:0;">🛍️</div>
+                <h3 style="font-size:1.02rem; font-weight:800; color:var(--text); margin:0;">Budget-Aware Search</h3>
+              </div>
+              <p style="color:var(--text-muted); font-size:0.84rem; line-height:1.45; margin:0 0 12px; flex:1;">Understands complex natural language constraints like <em>"laptop under 1500"</em> or <em>"headphones below $300"</em>.</p>
+              <span class="feat-tag" style="background:#ECFDF5; border-color:#A7F3D0; color:#059669; align-self:flex-start; font-size:0.68rem; padding:2px 8px;">Smart Filtering</span>
+            </div>
+
+            <div class="feature-box-compact">
+              <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                <div class="feat-icon-box" style="background:#EFF6FF; border:1px solid #BFDBFE; color:#2563EB; width:34px; height:34px; border-radius:8px; font-size:1.1rem; margin-bottom:0;">🔐</div>
+                <h3 style="font-size:1.02rem; font-weight:800; color:var(--text); margin:0;">Superadmin Control</h3>
+              </div>
+              <p style="color:var(--text-muted); font-size:0.84rem; line-height:1.45; margin:0 0 12px; flex:1;">Dedicated admin dashboard to manage catalogue, view live conversation analytics, and trigger model retraining.</p>
+              <span class="feat-tag" style="background:#EFF6FF; border-color:#BFDBFE; color:#2563EB; align-self:flex-start; font-size:0.68rem; padding:2px 8px;">Full CRUD + Metrics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="cinematic-video-section">
+    <div class="cinematic-video-wrapper">
+      <video src="assets/bro_cartoon_type_do_banakai.mp4" autoplay loop muted playsinline class="cinematic-video"></video>
+      <div class="video-overlay">
+        <div class="video-overlay-content">
+          <span class="live-badge"><span class="pulse-dot"></span> LIVE SIMULATION</span>
+          <h2 class="cinematic-title">Experience ApBot in Action</h2>
+          <p class="cinematic-desc">
+            Watch how the conversational AI assistant coordinates shopping carts, parses NLU intent tokens, and processes voice loops.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a class="brand" href="index.html">
+          <div class="brand-badge brand-logo-lottie"></div>
+          <span class="brand-text">ApBot<strong>Store</strong></span>
+        </a>
+        <p class="footer-desc">
+          ApBot Smart Assistant platform. Built with Python, TensorFlow, NLTK, Flask and Vanilla JS.
+        </p>
+        <div class="footer-links-row">
+          <a href="/admin/">Admin Portal</a>
+          <a href="/health">Health API</a>
+          <a href="/api/products">Catalogue JSON</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Popular Categories</h4>
+        <a href="products.html" onclick="window.ApBot.filterCategory('laptop')">Laptops &amp; Ultrabooks</a>
+        <a href="products.html" onclick="window.ApBot.filterCategory('phone')">Smartphones</a>
+        <a href="products.html" onclick="window.ApBot.filterCategory('headphones')">Wireless Headphones</a>
+        <a href="products.html" onclick="window.ApBot.filterCategory('smartwatch')">Smartwatches</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Support</h4>
+        <a href="javascript:void(0)" onclick="window.ApBot.openChat('Track my order')">Track My Order</a>
+        <a href="javascript:void(0)" onclick="window.ApBot.openChat('What is your return policy?')">Returns &amp; Refunds</a>
+        <a href="javascript:void(0)" onclick="window.ApBot.openChat('What payment methods do you accept?')">Payment Options</a>
+        <a href="javascript:void(0)" onclick="window.ApBot.openChat('Talk to a human')">Human Representative</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>ApBot Platform</h4>
+        <p class="footer-subtext">Built to unleash the power of AI/ML for intelligent e-commerce solutions.</p>
+        <div class="contest-badge" style="background:#EFF6FF; border:1px solid #DBEAFE; color:var(--primary);">
+          <span>🏆 Premium AI Solution</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 ApBot Store. All rights reserved. Made with 🧠 AI &amp; ❤️ by Team Codex Aura Solutions.</p>
+    </div>
+  </footer>
+
+  
+  <div id="productDetailModal" class="product-modal-backdrop" aria-hidden="true">
+    <div class="product-modal-card" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle">
+      <button id="closeProductModal" class="modal-close-btn" aria-label="Close product details">✕</button>
+      
+      <div class="product-modal-grid">
+        
+        <div class="modal-gallery-col">
+          <div class="modal-main-image-wrap">
+            <img id="modalProductImg" src="" alt="Product Image" class="modal-main-img" />
+            <span id="modalProductBadge" class="modal-badge-pill">Best Seller</span>
+          </div>
+          <div class="modal-trust-tags">
+            <div class="trust-tag">🛡️ <span>1-Year Official Warranty</span></div>
+            <div class="trust-tag">🚚 <span>Free Express Delivery</span></div>
+            <div class="trust-tag">🔄 <span>30-Day Hassle-Free Returns</span></div>
+          </div>
+        </div>
+
+        
+        <div class="modal-info-col">
+          <div class="modal-brand-category">
+            <span id="modalProductBrand" class="brand-tag">Apple</span>
+            <span class="dot-sep">•</span>
+            <span id="modalProductCat" class="cat-tag">Laptop</span>
+          </div>
+
+          <h2 id="modalProductTitle" class="modal-title">MacBook Air 13" M3</h2>
+
+          <div class="modal-rating-row">
+            <div class="modal-stars" id="modalProductStars">⭐⭐⭐⭐⭐</div>
+            <span id="modalProductRating" class="rating-num">4.9</span>
+            <span id="modalProductReviews" class="reviews-count">(3,420 reviews)</span>
+            <span id="modalProductStock" class="stock-badge in-stock">In Stock</span>
+          </div>
+
+          <div class="modal-price-box">
+            <div class="price-main">
+              <span id="modalProductPrice" class="current-price">$1,099.00</span>
+              <span id="modalProductOldPrice" class="old-price">$1,299.00</span>
+              <span id="modalProductDiscount" class="discount-pill">15% OFF</span>
+            </div>
+            <div class="tax-note">Includes all local taxes &amp; duty charges</div>
+          </div>
+
+          <div class="ai-insight-box">
+            <div class="ai-insight-head">
+              <span class="ai-sparkle">💡</span>
+              <strong>ApBot AI Match &amp; Verdict</strong>
+            </div>
+            <p id="modalAiInsight" class="ai-insight-text">
+              Top-rated device for programmers and creative designers. The M3 neural engine provides 18 hours of battery efficiency and blistering compile speeds.
+            </p>
+          </div>
+
+          <div class="modal-desc-box">
+            <h4>Overview &amp; Experience</h4>
+            <p id="modalProductDesc" class="modal-description">Product description goes here.</p>
+          </div>
+
+          <div class="modal-specs-box">
+            <h4>Key Specifications</h4>
+            <ul id="modalProductSpecs" class="modal-specs-list">
+              
+            </ul>
+          </div>
+
+          <div class="modal-actions-row">
+            <div class="qty-selector">
+              <button id="qtyMinus" class="qty-btn" aria-label="Decrease quantity">-</button>
+              <span id="qtyVal" class="qty-val">1</span>
+              <button id="qtyPlus" class="qty-btn" aria-label="Increase quantity">+</button>
+            </div>
+            <button id="modalAddToCartBtn" class="btn btn-yellow btn-lg">
+              <span>🛒 Add to Cart</span>
+            </button>
+            <button id="modalAskAiBtn" class="btn btn-primary btn-lg">
+              <span>🤖 Ask ApBot AI</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div id="onboardingModal" class="onboarding-backdrop" aria-hidden="true" style="display: none;">
+    <div class="onboarding-card" style="position: relative;">
+      <button id="closeOnboardingBtn" class="modal-close-btn" aria-label="Close onboarding" style="position: absolute; top: 15px; right: 15px; z-index: 10;">✕</button>
+      <div class="onboarding-grid">
+        <div class="onboarding-content">
+          <h2>Welcome to ApBot Store!</h2>
+          <p>Please enter your details to personalize your AI shopping experience.</p>
+          <form id="onboardingForm" class="onboarding-form">
+            <div class="form-group">
+              <label for="obName">Full Name</label>
+              <input type="text" id="obName" placeholder="e.g. Ahmed Bilal" required>
+            </div>
+            <div class="form-group">
+              <label for="obEmail">Email Address</label>
+              <input type="email" id="obEmail" placeholder="ahmed@example.com" required>
+            </div>
+            <button type="submit" id="obSubmitBtn" class="btn btn-primary btn-lg w-100">Start Shopping 🚀</button>
+          </form>
+          <div id="obSuccess" class="onboarding-success" style="display: none;">
+            <div id="obSuccessLottie" class="success-lottie"></div>
+            <h3>Welcome Aboard!</h3>
+            <p>Your personalized ApBot is ready. We've set up your profile!</p>
+          </div>
+        </div>
+        <div class="onboarding-visual">
+          <div id="onboardingLottieContainer" class="lottie-container" style="width: 320px; height: 320px;">
+            <dotlottie-player src="assets/about_anim_3.lottie" background="transparent" speed="1" style="width: 100%; height: 100%; transform: scale(1.2);" loop autoplay></dotlottie-player>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="floating-bot-container" id="floatingBotContainer">
+    
+    <div class="thought-bubble" id="thoughtBubble" title="Click to ask ApBot">
+      <span class="thought-icon">💡</span>
+      <span class="thought-text" id="thoughtText">👋 Hi! Need help finding the best laptop?</span>
+      <span class="thought-tail"></span>
+    </div>
+
+    
+    <button id="chatLauncher" class="bot-launcher" aria-label="Open ApBot AI Chat">
+      <div class="bot-lottie-wrap">
+        <div id="lottieContainer" class="bot-lottie-anim"></div>
+      </div>
+      <span class="launcher-status-ring"></span>
+    </button>
+  </div>
+
+  
+  <div id="chatWindow" class="chat-window" aria-hidden="true">
+    <header class="chat-head">
+      <div class="chat-head-left">
+        <div class="bot-head-avatar">
+          <i data-lucide="bot" style="width: 20px; height: 20px;"></i>
+        </div>
+        <div class="chat-head-info">
+          <div class="head-title-row">
+            <strong>ApBot AI</strong>
+            <span class="voice-badge" id="voiceBadge" title="AI Voice Active">
+              <i data-lucide="mic" style="width: 10px; height: 10px; margin-right: 2px;"></i>
+              <span>Voice ON</span>
+            </span>
+          </div>
+          <small id="chatStatusText"><span class="online-dot"></span> Online · Ready to assist</small>
+        </div>
+      </div>
+
+      <div class="chat-head-actions">
+        <button id="chatHistoryBtn" class="head-btn head-btn-icon-only" title="Chat History" aria-label="Chat History">
+          <i data-lucide="history" style="width: 14px; height: 14px;"></i>
+        </button>
+        <button id="chatVoice" class="head-btn head-btn-icon-only" title="Toggle AI Voice Response" aria-label="Toggle AI Voice Response">
+          <i data-lucide="volume-2" style="width: 14px; height: 14px;"></i>
+        </button>
+        <button id="chatSound" class="head-btn head-btn-icon-only" title="Toggle sound effects" aria-label="Toggle sound">
+          <i data-lucide="bell" style="width: 14px; height: 14px;"></i>
+        </button>
+        <button id="chatClose" class="head-btn head-btn-icon-only close-btn" title="Close" aria-label="Close chat">
+          <i data-lucide="x" style="width: 14px; height: 14px;"></i>
+        </button>
+      </div>
+    </header>
+
+    
+    <div id="chatHistoryPanel" class="chat-history-panel" style="display:none;">
+      <div class="history-panel-header">
+        <h4><i data-lucide="clock" style="width:16px;height:16px;vertical-align:middle;margin-right:6px;"></i>Chat History</h4>
+        <button id="closeHistoryPanel" class="history-close-btn" title="Close history">✕</button>
+      </div>
+      <div id="historyList" class="history-list">
+        <div class="history-empty">No chat history yet</div>
+      </div>
+      <div class="history-panel-footer">
+        <button id="clearAllChats" class="history-clear-btn">
+          <i data-lucide="trash-2" style="width:14px;height:14px;"></i> Clear All Chats
+        </button>
+      </div>
+    </div>
+
+    <div id="chatBody" class="chat-body" aria-live="polite"></div>
+
+    <div id="chatSuggestions" class="chat-suggestions"></div>
+
+    
+    <div id="voiceWaveBar" class="voice-wave-bar" style="display:none;">
+      <div class="wave-animation">
+        <span class="wave-bar"></span>
+        <span class="wave-bar"></span>
+        <span class="wave-bar"></span>
+        <span class="wave-bar"></span>
+        <span class="wave-bar"></span>
+      </div>
+      <span id="voiceStatusText">ApBot is speaking...</span>
+      <button id="voiceStopBtn" class="voice-stop-btn" title="Stop Speaking">⏹ Stop</button>
+    </div>
+
+    
+    <footer class="chat-input-bar">
+      <button id="quickHelp" class="input-icon-btn" title="Quick actions" aria-label="Quick actions">
+        <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i>
+      </button>
+      <input id="chatInput" type="text" placeholder="Ask ApBot a question or speak..." autocomplete="off" aria-label="Message ApBot" />
+      <button id="chatMic" class="mic-btn" title="Speak to ApBot (Speech-to-Text)" aria-label="Microphone">
+        <i data-lucide="mic" style="width: 18px; height: 18px;"></i>
+      </button>
+      <button id="chatSend" class="send-btn" aria-label="Send message">
+        <i data-lucide="send" style="width: 16px; height: 16px; margin-left: 2px;"></i>
+      </button>
+    </footer>
+  </div>
+
+  
+  <div id="wishlistDrawer" class="cart-drawer-backdrop" aria-hidden="true">
+    <div class="cart-drawer" role="dialog" aria-modal="true">
+      <div class="cart-drawer-header">
+        <h3>My Wishlist <span style="color:#E11D48;">&#10084;</span></h3>
+        <button id="closeWishlistDrawer" class="cart-close-btn" aria-label="Close wishlist">&#10005;</button>
+      </div>
+      <div id="wishlistDrawerItems" class="cart-drawer-items-list"></div>
+    </div>
+  </div>
+
+  
+  <div id="cartDrawer" class="cart-drawer-backdrop" aria-hidden="true">
+    <div class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+      <div class="cart-drawer-header">
+        <h3 id="cartDrawerTitle">Your Shopping Cart</h3>
+        <button id="closeCartDrawer" class="cart-close-btn" aria-label="Close cart">✕</button>
+      </div>
+      
+      <div id="cartDrawerItems" class="cart-drawer-items-list">
+        
+      </div>
+      
+      <div class="cart-drawer-footer">
+        <div class="cart-summary-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">$0.00</span>
+        </div>
+        <div class="cart-summary-row shipping-row">
+          <span>Shipping</span>
+          <span class="shipping-free">FREE EXPRESS</span>
+        </div>
+        <div class="cart-summary-divider"></div>
+        <div class="cart-summary-row total-row">
+          <span>Total</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        
+        
+        <div id="cartIntelligenceBox" style="margin-top: 14px;"></div>
+        
+        <button id="checkoutBtn" class="btn btn-primary btn-block checkout-btn" style="width:100%; margin-top:14px; gap:8px;">
+          <span>Proceed to Checkout</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
