@@ -1,8 +1,10 @@
-# 🤖 ApBot — AI & Machine Learning Mania
+# dY - ApBot Store
 
 **An award-ready E-Commerce Assistant Chatbot** that simulates human conversation by matching user prompts to scripted responses — built with **Python, TensorFlow/Keras, NLTK** and served through a **Flask REST API**.
 
 > **AI & Machine Learning Mania — Contest Entry**
+> **Team Name**: Neural Creators
+> **Repository Link**: [https://github.com/bkhanzaza551-a11y/Neural_creators](https://github.com/bkhanzaza551-a11y/Neural_creators)
 > 100% test-pass rate · 98–100% intent-classification accuracy · Zero-dependency fallback engine · Responsive chat-first storefront
 
 ---
